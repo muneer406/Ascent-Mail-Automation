@@ -127,6 +127,9 @@ class MailAutomationSystem:
                 )
                 logger.info(f"Auto-reply sent to {email['sender']}")
 
+                # Mark email as read only for auto-replied emails
+                mark_as_read(self.service, email["id"])
+
             elif action == "escalated":
                 # Send reassuring response to applicant
                 try:
@@ -161,6 +164,8 @@ class MailAutomationSystem:
                     # Still mark as escalated in DB even if email failed
                     # The critical logs above will alert administrators
 
+                # Do NOT mark escalated emails as read - leave them unread for manual review
+
             elif action == "error":
                 logger.error(f"Error processing email: {reason}")
                 self.error_count += 1
@@ -170,9 +175,8 @@ class MailAutomationSystem:
                     return False
                 return True
 
-            # Mark email as processed
-            mark_as_read(self.service, email["id"])
-            self.error_count = 0  # Reset error count on success
+            # Reset error count on success
+            self.error_count = 0
 
             return True
 
