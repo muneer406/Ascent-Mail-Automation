@@ -1,0 +1,1196 @@
+Q: When is Ascent TechFest 2026?
+A: Ascent TechFest 2026 is scheduled for March 15-16, 2026. The event will run from 9:00 AM to 5:00 PM both days.
+
+Q: Where will the event be held?
+A: The event will be held at the Main Campus Auditorium and adjacent tech labs. The venue is easily accessible via the main gate entrance. Parking is available in Lot B.
+
+Q: What is the entry fee?
+A: Ascent TechFest 2026 is completely FREE for all participants. No registration or entry fee is required.
+
+Q: Can I participate remotely?
+A: No, Ascent TechFest 2026 is an on-campus event only. All activities and competitions must be attended in person at the venue.
+
+Q: How do I register for the event?
+A: Registration is now open on our website at www.ascenttechfest.com. Simply fill out the registration form with your details and you're all set. You'll receive a confirmation email with your participant ID.
+
+Q: What events are featured at Ascent TechFest?
+A: Ascent TechFest features: Coding Competitions, Web Development Challenges, AI/ML Workshops, Robotics Showcase, Cybersecurity Seminars, Startup Pitching, Tech Talks, and Hackathon.
+
+Q: Is there a hackathon component?
+A: Yes! We have a 24-hour hackathon as part of Ascent TechFest 2026. Teams of 3-5 members can participate. Prizes worth Rs. 1,50,000 will be awarded to top 3 teams.
+
+Q: What should I bring to the event?
+A: Please bring: Government-issued ID, Valid college ID, Laptop/Desktop for coding events, Power bank. Food and refreshments will be provided.
+
+Q: Is food provided at the venue?
+A: Yes, complimentary lunch and snacks will be provided for all participants both days. We accommodate vegetarian and non-vegetarian preferences.
+
+Q: How can companies sponsor Ascent TechFest?
+A: Interested companies can reach out to sponsors@ascenttechfest.com with details about your company for sponsorship packages.
+
+Q: Will there be company recruitment drives?
+A: Yes! Over 25 companies will be participating in recruitment drives on both days. It's a great opportunity to interact with potential employers.
+
+Q: How do I reach the venue?
+A: The venue is at the Main Campus. You can reach via auto-rickshaw, cab services (Uber, Ola), college shuttle, or own transport. Parking in Lot B.
+
+Q: Can I participate in multiple events?
+A: Yes! You can participate in as many events as you want. Our schedule is designed to allow multiple competitions throughout the two days.
+
+Q: Will the event be live-streamed?
+A: Yes! The opening ceremony, keynote speeches, and awards ceremony will be live-streamed on our YouTube channel.
+
+Q: How can I volunteer for Ascent TechFest?
+A: Send us an email at volunteers@ascenttechfest.com with your interest areas. Volunteers get free entry and certificates.
+
+Q: How do I contact the organizing team?
+A: Email: events@ascenttechfest.com, Phone: +91-9876-543-210, Instagram: @ascenttechfest, Website: www.ascenttechfest.com
+
+Q: What if I can't attend after registering?
+A: You can cancel registration up to 3 days before the event. Contact cancellations@ascenttechfest.com. No refunds apply as the event is free.
+
+Q: Are there disabled-accessible facilities?
+A: Yes! The venue has wheelchair accessibility, accessible washrooms, and dedicated parking for persons with disabilities.
+Q: What is the team size?
+A: 2–3 members per team.
+Q: Can cross-college teams participate?
+A: Yes, cross-campus teams are allowed.
+Registration & Team Formation
+Q: Do we register individually or as a team?
+A: Register individually first, then form a team.
+Q: Can we change teams later?
+A: No. Teams are final once confirmed.
+Q: What happens after registration?
+A: You'll receive instructions for the Round 1 Kaggle competition.
+Competition Structure
+Q: How many rounds are there?
+A: 2 rounds: 
+Round 1: Online Kaggle qualifier
+Round 2: 10-hour offline finals.
+Q: How do we qualify for finals?
+A: Top 25 teams from Round 1 leaderboard qualify.
+Round 1 (Online Qualifier)
+Q: How does Round 1 work?
+A: You'll get a dataset and submit predictions on Kaggle.
+Q: Can we submit multiple times?
+A: Yes. Your best score will be considered.
+Q: How are we evaluated?
+A: Based on the defined metric (e.g., RMSE, F1-score) on hidden test data.
+Finals (Offline Event)
+Q: What happens in the finals?
+A: Dataset release, 7-hour model building, leaderboard competition, code audit + pitch for top teams.
+Q: How long is the finals event?
+A: 10 hours (10:00 AM – 8:00 PM).
+Q: What is the 'leaderboard freeze'?
+A: From 4 PM onward, scores are hidden until final reveal.
+Data & Modeling Rules
+Q: Can we use external datasets?
+A: No, unless explicitly allowed.
+Q: Can we use pre-trained models?
+A: No, unless specified.
+Q: What is data leakage?
+A: Using test data during training—this leads to disqualification.
+Compute & Tools
+Q: What compute resources are allowed?
+A: Only free-tier compute (Kaggle / Colab Free).
+Q: Can we use paid GPUs (Colab Pro, etc.)?
+A: No. This leads to immediate disqualification.
+Q: Can we use local machines?
+A: Yes, but within fair usage guidelines.
+Mentorship
+Q: Will mentors help?
+A: Yes, for guidance and debugging.
+Q: Will mentors help with modeling/code?
+A: No direct solutions will be given.
+Evaluation & Final Round
+Q: What happens after submissions close?
+A: Top 5 teams undergo a code audit.
+Q: What is checked in code audit?
+A: Reproducibility, no hardcoding, valid feature engineering.
+Q: Do finalists need to present?
+A: Yes, top teams give a 3-minute explanation.
+Logistics
+Q: What should we bring?
+A: Laptop + charger, pre-installed tools (optional).
+Q: Will internet and food be provided?
+A: Yes, both will be provided.
+Rules & Compliance
+Q: What leads to disqualification?
+A: Data leakage, plagiarism/copied notebooks, hardcoding outputs, paid compute usage, misconduct.
+AI Film Making Challenge
+
+General Information
+Q: What is the AI Film Making Challenge?
+A: It is a live, on-ground creative competition held at TechFest Ascent 2026 where participants create a 1–2 minute AI-generated film within a limited timeframe. It blends storytelling, creativity, and AI tooling in a rapid-production format.
+Q: When and where is the event?
+A: The event is held on May 17, 2026, at the Scaler School of Technology campus. Full check-in and logistics details will be shared with confirmed participants via WhatsApp.
+Q: How long is the event?
+A: The total event duration is 1.5 hours, covering the briefing session, film creation window, live screening, and awards announcement.
+Q: Do I need prior film-making experience?
+A: NO. The event is open to everyone. No prior film-making or video editing experience is required. A basic familiarity with AI tools is recommended to make the most of your creation time.
+Q: Who is eligible to participate?
+A: The event is open to all students and individuals who are participants of TechFest Ascent 2026. There are no restrictions based on year, discipline, or background.
+Registration & RSVP
+Q: How do I register for the event?
+A: Register individually on Unstop by clicking the 'Register Now' button on the event page. After registration, join the official WhatsApp community where the RSVP confirmation form will be shared.
+Q: Is registration on Unstop enough, or do I also need to RSVP?
+A: Both steps are mandatory. Registering on Unstop reserves your interest, but your spot is only confirmed once you submit the RSVP form shared in the WhatsApp community. Missing the RSVP will result in your slot being released.
+Q: What happens if I miss the RSVP window?
+A: If you do not submit the RSVP form within the specified window, your slot will be released to other registrants. You may lose your confirmed seat. Monitor the WhatsApp community closely for the RSVP deadline.
+Q: Is this an individual competition or can I register as a team?
+A: This is an individual competition only. Each participant must register and submit their own film. Team entries are not permitted.
+Q: Can multiple people collaborate on a single submission informally?
+A: NO. This is strictly an individual competition. External collaboration or assistance during the event is not permitted.
+Q: Where will I receive event updates and instructions?
+A: All updates — including the rulebook, check-in instructions, submission form link, and any last-minute announcements — will be shared via the official WhatsApp community. Follow the event's Instagram page for highlights and general announcements.
+Event Format & Rules
+Q: What is the format of the event?
+A: The event follows this flow: Briefing → Theme Reveal → Film Creation Window → Submission → Live Screening → Judging & Feedback → Winner Announcement. Everything happens on-ground on the same day.
+Q: When is the theme revealed?
+A: The theme is revealed at the on-ground briefing session on the day of the event. The theme is retro-based. Conceptualisation begins only after the briefing.
+Q: What is the required film duration?
+A: Your final film must be strictly between 1 and 2 minutes in length. Films that are shorter than 1 minute or longer than 2 minutes will be disqualified.
+Q: Can I refine my film during the creation window?
+A: Yes. You may iterate and refine your film as many times as you wish during the allotted creation window. However, only the final version submitted before the deadline will be evaluated.
+Q: Is pre-planning or storyboarding before the event allowed?
+A: You may familiarise yourself with your tools and have a creative mindset ready, but all actual film content must be created during the event's creation window. Bringing pre-made or pre-created assets will lead to disqualification.
+Q: Are there any restrictions on language or audio used in the film?
+A: Only English is permitted for all audio, dialogue, and text used in the film. Content must remain appropriate and respectful. Any sexually explicit, discriminatory, hateful, graphically violent, politically inflammatory, or disrespectful content will result in immediate disqualification.
+Submission & Evaluation
+Q: How do I submit my film?
+A: Submission will be done through a shared platform link. The exact submission form link will be shared with confirmed participants via the WhatsApp community before and during the event.
+Q: What happens if my submission fails or I face a technical error?
+A: Immediately alert the event coordinators present on-ground. Do not wait until the deadline has passed. Technical issues reported in real-time may be assessed case by case by the organising team.
+Q: What are the judging criteria?
+A: Films are evaluated on five parameters: (1) Concept Originality, (2) Adherence to the given theme, (3) Storytelling clarity, (4) Technical execution using AI tools, and (5) Overall presentation.
+Q: Will all submitted films be screened publicly?
+A: NO. Only selected entries will be screened live in front of the audience and judges. Not every submission is guaranteed a public screening. Shortlisted entries will receive live judge feedback.
+Q: When are winners announced?
+A: Winners are announced after the live judging and feedback session, on the same day as the event — May 17, 2026.
+Q: Is the judges' decision final?
+A: Yes. The decision of the judges is final and binding. No appeals or reevaluations will be entertained.
+Q: What file format should the final submission be in?
+A: The final film must be submitted strictly in MP4 format. Submissions in any other format will not be accepted. Participants are responsible for ensuring the file is fully playable; unplayable or corrupted files will not be evaluated.
+Logistics & Requirements
+Q: What should I bring to the event?
+A: You must bring: (1) your personal laptop (mandatory), (2) pre-installed AI tools of your choice, (3) your device charger, and (4) headphones (recommended for audio work).
+Q: Will the internet access be provided?
+A: Yes, it will be provided on-site. However, participants are advised to keep a mobile data backup in case of connectivity fluctuations.
+Q: Will charging points be available at the venue?
+A: Limited charging points may be available. Participants are advised to arrive with fully charged devices and carry necessary adapters or extensions if required.
+Q: What if my device crashes or I lose progress during the creation window?
+A: Participants are responsible for managing their workflow and backups. Organizers will not extend time for individual technical issues. Planning and saving progress frequently is strongly advised.
+Q: What AI tools am I allowed to use?
+A: There is no restriction on which AI tools you use, as long as all content is generated during the event window. Pre-installing and testing your tools beforehand is strongly recommended.
+Q: Can I use pre-made assets, stock footage, or previously created content?
+A: NO. All content must be original and created during the event. Submitting any pre-made or previously created work will result in immediate disqualification.
+Q: Is accommodation provided for outstation participants?
+A: No accommodation is provided. All participants must report to campus on May 17. Plan your travel and stay independently.
+Q: What should I do to prepare before the event?
+A: Install and test your preferred AI tools in advance. Familiarise yourself with the event format and judging criteria. Charge your devices fully. Join the WhatsApp community and complete the RSVP. Arrive on time for the briefing session.
+Disqualification & Policies
+Q: What actions will lead to disqualification?
+A: You will be disqualified for: submitting plagiarised or copied content; film duration outside the 1–2 minute range; submission of offensive, vulgar, or disrespectful content; late submission after the deadline; or submitting any pre-made or previously created work.
+Q: What counts as 'offensive or inappropriate' content?
+A: Any content that is sexually explicit, promotes discrimination, contains hate speech, depicts graphic violence, is politically inflammatory, or is disrespectful to any individual, community, religion, or institution is considered inappropriate and will result in immediate disqualification.
+Q: Can my submitted film be used by the organizers?
+A: By participating, you grant the organizers permission to use submitted films for promotional, showcase, and documentation purposes across official platforms, with due credit to the creator.
+Q: Can I use content that I made before the event but modify it during the event?
+A: No. Any film or asset that was created or began development before the event's creation window is considered pre-made content and is not permitted. All work must originate within the event window.
+Miscellaneous / Support
+Q: What if I arrive late to the briefing?
+A: You risk missing the theme reveal and key instructions. Since the creation window is time-bound, arriving late significantly reduces your available production time. Punctual attendance is strongly advised.
+Q: Can I participate if I have no experience with AI tools?
+A: Basic familiarity with AI tools is recommended. Participants who have never used AI generation tools before may find the time constraint challenging. Explore tools like Runway, Pika, Kling, or similar platforms before the event.
+Q: Will there be any practice or trial round before the competition begins?
+A: No formal practice round is planned. The briefing session will clarify the rules and judging criteria, but the creation window begins immediately after.
+Q: How will I know if my registration and RSVP are confirmed?
+A: Once your RSVP is submitted and confirmed, you will receive a confirmation notification and all further event details via the WhatsApp community.
+Robo Soccer
+
+Event Overview
+Q: What is Robo Soccer?
+A: Robo Soccer is a high-energy, team-based robotics competition where participants design and control robots to compete in a 2v2 football-style match on a turf arena.
+Q: What is the objective of the competition?
+A: To score more goals than the opponent by pushing the ball into their goal while defending your own.
+Q: What skills are evaluated?
+A: Real-time control & coordination, team strategy, robot design & stability, and offensive and defensive gameplay.
+Q: Is this an autonomous or manual event?
+A: Manual control (real-time operation required).
+Eligibility & Team Rules
+Q: Who can participate?
+A: Undergraduate students from any college/institution.
+Q: What is the team size?
+A: 2–4 members per team.
+Q: How many robots per team?
+A: 2 robots per team will play simultaneously.
+Q: Are cross-college teams allowed?
+A: Yes.
+Q: Can a participant be part of multiple teams?
+A: No.
+Q: Can team members be changed after registration?
+A: No.
+Registration & Qualification Process
+Q: What is the registration process?
+A: 1. Register individually on Unstop. 2. Create/join a team. 3. Join WhatsApp community. 4. Submit Round 1 video.
+Q: What is Round 1 (Online Qualification)?
+A: Teams must upload a video demonstrating: movement (forward, backward, turning) and ball control (if possible).
+Q: How are teams shortlisted?
+A: Based on control, build quality, and functionality.
+Q: What happens after qualification?
+A: Shortlisted teams move to Round 2 (on-campus matches).
+Important Dates & Timeline
+Q: What is the complete timeline?
+A: 2 April 2026: Registrations Open 
+22 April 2026: Registrations Close 
+23–24 April 2026: Round 1 Submission 
+25 April 2026: Round 1 Results 
+27–29 April 2026: RSVP Confirmation Window 
+29–30 April 2026: Waitlist Window 
+By 1 May 2026: Final Announcement. 
+Event Day (16 May 2026): 
+10:30–11:30 AM Arena Setup
+11:30 AM–12:00 PM Registration & Robot Inspection
+12:00–2:30 PM Robo Soccer Matches
+2:15–2:30 PM Results & Prize Distribution.
+Match Format
+Q: What is the match format?
+A: 2 vs 2 robot match. Each team uses 2 robots.
+Q: What is the match duration?
+A: 5 minutes total: 2-minute half, 1-minute break, 2-minute half.
+Q: How is the winner decided?
+A: Team with more goals wins.
+Q: What happens in case of a tie?
+A: 2-minute extra time, then golden goal if still tied.
+Q: Is maintenance allowed during matches?
+A: Yes, up to 30 seconds per match.
+Arena Details
+Q: What is the arena surface?
+A: Artificial/false grass (football turf).
+Q: What is the arena size?
+A: Approximately 10 m x 5 m.
+Q: What are the goal dimensions?
+A: ~50 cm width.
+Q: What ball will be used?
+A: Pool ball (~57 mm diameter).
+Q: Can robots leave the boundary?
+A: No. Boundaries must not be crossed.
+Robot Specifications
+Q: What are the size constraints?
+A: Max 30 cm x 30 cm x 20 cm.
+Q: What is the maximum weight allowed?
+A: 3 kg (±5%).
+Q: Is there a budget limit?
+A: Rs. 2000 (±5%).
+Q: Are prebuilt kits allowed?
+A: No.
+Q: Are external mechanisms allowed?
+A: Yes (kickers/pushers), but must not trap the ball or damage the ball.
+Q: Are unsafe components allowed?
+A: No.
+Q: Will inspection be conducted?
+A: Yes, mandatory before matches.
+Gameplay Rules
+Q: Can robots trap the ball?
+A: No.
+Q: Can robots damage the ball?
+A: No.
+Q: Is physical contact between robots allowed?
+A: Yes (within fair play limits).
+Q: Can teams interfere manually during play?
+A: No.
+Q: What happens if a robot malfunctions?
+A: Team must manage within allowed time.
+Judging & Scoring
+Q: How is scoring done?
+A: Goals scored determine the winner.
+Q: What if rules are violated?
+A: Penalties or match decisions by referee.
+Q: Are judges' decisions final?
+A: Yes.
+Disqualification Criteria
+Q: What can lead to disqualification?
+A: Using prebuilt kits, unsafe robot design, damaging/trapping the ball, rule violations, misconduct, or not reporting on time.
+Facilities & Setup
+Q: What setup will be available?
+A: Goalposts, boundary markings, power supply, arena barriers, scoreboard & timer, referee + volunteers.
+Q: Will there be safety measures?
+A: Yes: fire extinguisher, cable management, and safety inspection.
+What Should Participants Bring?
+Q: What should participants bring?
+A: 2 robots, batteries & backup, tools & spare parts, controllers/modules, and a laptop.
+Communication & Updates
+Q: Is joining the WhatsApp community mandatory?
+A: Yes.
+Q: What will be shared?
+A: Updates, schedules, and instructions.
+Results & Rewards
+Q: What is the prize pool?
+A: Rs. 10,000.
+Q: When are results announced?
+A: 2:15 PM – 2:30 PM (event day).
+Important Participant Advisory
+Q: What should participants keep in mind?
+A: Bring fully tested robots, expect limited setup time, follow match schedules strictly, and ensure rule compliance.
+Additional Information
+Q: Any additional info?
+A: Practice time is limited. Pit area with power is available. Updates via WhatsApp. Must attend on-campus after RSVP.
+Contact & Support
+Q: How to contact support?
+A: Email: help_ascent@sst.scaler.com
+Robo Run
+
+Event Overview
+Q: What is Robo Run?
+A: Robo Run is an autonomous robotics competition where participants design and build a robot capable of following a predefined black-line track with high precision and speed.
+Q: What is the objective of the competition?
+A: To complete the track in the shortest possible time while maintaining accuracy and minimizing deviations.
+Q: What skills are evaluated in this event?
+A: Sensor integration (IR/camera), control systems and logic, path optimization, stability and consistency, and speed with accuracy.
+Q: Is this a hardware-only or software + hardware challenge?
+A: Both. You are expected to integrate electronics, mechanical design, and programming.
+Eligibility & Team Rules
+Q: Who can participate?
+A: Undergraduate students from any college, branch, or year.
+Q: What is the team size?
+A: Minimum 1 and maximum 3 members.
+Q: Are cross-college teams allowed?
+A: Yes.
+Q: Can a participant be part of multiple teams?
+A: No.
+Q: Is individual participation allowed?
+A: Yes (team of 1).
+Q: Can team members be changed after registration?
+A: No changes allowed after confirmation.
+Registration & Qualification Process
+Q: What is the complete registration flow?
+A: Register individually on Unstop, create or join a team, join official WhatsApp community, and upload Round 1 video.
+Q: What details are required during registration?
+A: Name, email, phone, college & course, team details, and technical background.
+Q: What is Round 1 (Online Qualification)?
+A: Teams must submit a video demonstrating basic robot movement (forward, backward, left, right) OR line-following capability.
+Q: How will submissions be evaluated?
+A: Based on functionality, stability, and basic control logic.
+Q: What happens after qualification?
+A: Shortlisted teams advance to Round 2 (on-campus competition).
+Important Dates & Timeline
+Q: What is the complete timeline for Robo Run?
+A: 2 April 2026: Registrations Open 
+22 April 2026: Registrations Close 
+23-24 April 2026: Round 1 Video Submission 
+25 April 2026: Round 1 Results Announced 
+27-29 April 2026: RSVP Confirmation Window 
+By 1 May 2026: Final Confirmation + Event Details Shared.
+Event Day (16 May 2026): 
+11:30 AM-12:00 PM Verification & Robot Inspection
+3:30-4:00 PM Arena Setup
+4:00-5:45 PM Robo Run Competition
+5:45-6:00 PM Results & Prize Distribution.
+Event Day Structure & Flow
+Q: When is the event scheduled?
+A: Date: 16 May 2026. Time: 4:00 PM - 5:45 PM.
+Q: What happens before Robo Run begins?
+A: Arena setup, participant check-in, robot inspection, and slot allocation.
+Q: When should participants report?
+A: At least 30-45 minutes before their slot.
+Q: What happens during check-in?
+A: Identity verification, team confirmation, and robot inspection.
+Q: What if I arrive late?
+A: You may lose your attempt, be moved to the last slot, or be disqualified depending on the delay.
+Arena & Track Details
+Q: What is the track format?
+A: Black line on a white surface.
+Q: What are the approximate dimensions?
+A: ~8 ft x 4 ft.
+Q: Will the track be perfectly flat?
+A: Efforts will be made, but minor imperfections (joints, tape edges) may exist.
+Q: Are there sharp turns or curves?
+A: Yes, expect turns requiring calibration and control.
+Q: Will lighting conditions be controlled?
+A: Indoor setup, but slight variations may occur.
+Q: Will the exact track be revealed beforehand?
+A: No. Final track is revealed on event day.
+Q: Is practice allowed on the actual track?
+A: Limited practice/setup time may be provided.
+Robot Specifications
+Q: What are the size constraints?
+A: Maximum 20 cm x 20 cm footprint.
+Q: What is the maximum battery voltage?
+A: 18V.
+Q: What is the budget limit?
+A: Rs. 2000 (plus or minus 5%).
+Q: Are prebuilt kits allowed?
+A: No. Robots must be self-built.
+Q: What types of sensors are allowed?
+A: IR sensors and camera-based systems.
+Q: Are wireless modules allowed?
+A: Not required. Robot must function autonomously.
+Q: Are unsafe components allowed?
+A: No (sharp edges, exposed wiring, hazardous materials).
+Q: Will robots be inspected?
+A: Yes, mandatory technical inspection before participation.
+Attempt Rules & Execution
+Q: How many attempts are allowed?
+A: 2 attempts per team.
+Q: How is the attempt conducted?
+A: Robot placed at start line, starts on signal, runs autonomously.
+Q: How is timing recorded?
+A: Start: crossing start line. End: reaching finish line.
+Q: What if the robot stops or fails?
+A: That attempt is counted.
+Q: Can adjustments be made between attempts?
+A: Yes, within the allowed time window.
+Q: Can batteries be changed between attempts?
+A: Yes.
+Judging & Scoring
+Q: What determines the winner?
+A: Fastest completion time with minimum penalties.
+Q: What penalties apply?
+A: Leaving track (+5 seconds), loss of control, manual interference (+10 seconds).
+Q: What happens in case of a tie?
+A: Tie-breaking criteria will be decided by judges.
+Q: Is manual correction allowed during run?
+A: No.
+Q: Are judges' decisions final?
+A: Yes.
+Disqualification Criteria
+Q: What can lead to disqualification?
+A: Using prebuilt kits, violating size/voltage/budget limits, unsafe robot design, manual intervention during run, not reporting on time, or misconduct.
+Facilities & On-Ground Support
+Q: Will power supply be available?
+A: Yes (limited extension boards).
+Q: Will there be a pit area?
+A: Yes, for setup and adjustments.
+Q: Will tools be provided?
+A: Basic support only - bring your own tools.
+Q: Will internet be available?
+A: Not guaranteed.
+What Should Participants Bring?
+Q: What should participants bring?
+A: Fully built robot, backup batteries, tools & spare parts, laptop (if needed), charger & extension board, and sensor calibration setup (if required).
+Communication & Updates
+Q: Is joining the WhatsApp community mandatory?
+A: Yes.
+Q: What will be shared there?
+A: Submission links, updates, slot timings, and instructions.
+Results & Rewards
+Q: What is the prize pool?
+A: Rs. 10,000.
+Q: When will results be announced?
+A: 5:45 PM - 6:00 PM on event day.
+Q: Will certificates be provided?
+A: Yes (for participants/winners).
+Important Participant Advisory
+Q: What should participants keep in mind?
+A: Bring a fully tested robot, do not rely on on-ground fixes, follow assigned time slots strictly, expect limited setup time, and ensure compliance with all rules.
+Contact & Support
+Q: How to contact support?
+A: Email: help_ascent@sst.scaler.com
+Robo Race
+
+Event Overview
+Q: What is Robo Race?
+A: Robo Race is a speed-based robotics competition where participants design and control robots to navigate through a challenging obstacle course in the shortest possible time.
+Q: What is the objective of the competition?
+A: To complete a predefined obstacle course as quickly as possible while avoiding collisions and maintaining control.
+Q: What skills are evaluated?
+A: Mechanical design & stability, control systems (manual wireless control), navigation & obstacle handling, and speed vs precision optimization.
+Q: Is this an autonomous or manual event?
+A: Manual control (wireless operation required).
+Eligibility & Team Rules
+Q: Who can participate?
+A: Undergraduate students from any college/institution.
+Q: What is the team size?
+A: 1-3 members.
+Q: Are cross-college teams allowed?
+A: Yes.
+Q: Can a participant be part of multiple teams?
+A: No.
+Q: Is individual participation allowed?
+A: Yes.
+Q: Can team members be changed later?
+A: No.
+Q: How many members can be near the arena during a run?
+A: Only one member is allowed near the arena.
+Registration & Qualification Process
+Q: What is the registration process?
+A: 1. Register individually on Unstop. 2. Create/join a team. 3. Join WhatsApp community. 4. Submit Round 1 video.
+Q: What is Round 1 (Online Qualification)?
+A: Teams must upload a video demonstrating forward/backward movement, turning, and basic obstacle handling (if possible).
+Q: How are teams shortlisted?
+A: Based on control, stability, and functionality.
+Q: What happens after qualification?
+A: Shortlisted teams proceed to Round 2 (on-campus event).
+Important Dates & Timeline
+Q: What is the complete timeline?
+A: 2 April 2026: Registrations Open  
+22 April 2026: Registrations Close 
+23-24 April 2026: Round 1 Submission 
+25 April 2026: Round 1 Results 
+26-28 April 2026: RSVP Confirmation 
+29-30 April 2026: Waitlist Window 
+By 1 May 2026: Final Announcement.
+Event Day (16 May 2026): 
+10:30-11:30 AM Track Setup
+11:30 AM-12:00 PM Verification & Inspection
+2:30-4:00 PM Robo Race Event
+4:00-4:15 PM Results & Prize Distribution.
+Arena & Track Details
+Q: What does the arena consist of?
+A: Cones, wooden planks (ramps & paths), barriers, and marbles/pebbles.
+Q: What is the approximate course size?
+A: ~15 ft x 20 ft setup area, ~20 meters course length.
+Q: What types of obstacles can be expected?
+A: Ramps, slopes, platforms, and loose obstacles.
+Q: Will the exact track be shared before the event?
+A: No. Final track is revealed on event day.
+Q: Can teams bypass obstacles?
+A: No. Strictly prohibited.
+Robot Specifications
+Q: What are the size constraints?
+A: Max 30 cm x 30 cm x 20 cm (penalty if exceeded).
+Q: What is the maximum weight allowed?
+A: 3 kg (penalty if exceeded).
+Q: What type of power is allowed?
+A: Onboard DC battery only.
+Q: Are external power sources allowed?
+A: No.
+Q: What control system is required?
+A: Wireless (Bluetooth / WiFi / RF).
+Q: Must the robot be self-contained?
+A: Yes.
+Q: Are unsafe components allowed?
+A: No.
+Attempt Rules & Execution
+Q: How many runs are allowed?
+A: 2 runs per team.
+Q: How is scoring calculated?
+A: Best time out of two runs.
+Q: How does the run start and end?
+A: Starts when robot begins movement. Ends at finish line.
+Q: Can the robot be touched during the run?
+A: No.
+Q: What happens if the robot leaves the track?
+A: Penalty will be applied.
+Judging & Scoring
+Q: What determines the winner?
+A: Fastest completion time, accuracy, and penalty adjustments.
+Q: What penalties apply?
+A: Hitting obstacles, leaving boundaries, and rule violations.
+Q: Are judges' decisions final?
+A: Yes.
+Disqualification Criteria
+Q: What can lead to disqualification?
+A: External power usage, unsafe robot design, violating size/weight constraints, manual intervention, not reporting on time, or misconduct.
+Facilities & Setup
+Q: What setup will be available?
+A: Timer system (laptop/monitor), display screen, extension boards (2-3), and control tables.
+Q: Will a pit/setup area be available?
+A: Yes.
+Q: Will tools be provided?
+A: Limited support only.
+What Should Participants Bring?
+Q: What should participants bring?
+A: Robot & components, batteries & backup, tools & spares, laptop (if needed), and extension board (recommended).
+Communication & Updates
+Q: Is WhatsApp group mandatory?
+A: Yes.
+Q: What will be shared there?
+A: Submission links, event updates, instructions, and coordination details.
+Results & Rewards
+Q: What is the prize pool?
+A: Rs. 10,000.
+Q: When will results be announced?
+A: 4:00 PM - 4:15 PM on event day.
+Q: Will certificates be provided?
+A: Yes.
+Important Participant Advisory
+Q: What should participants keep in mind?
+A: Bring a fully tested robot, expect limited setup time, follow time slots strictly, do not rely on last-minute fixes, and ensure rule compliance.
+Additional Information
+Q: Any additional info?
+A: Practice time will be limited. On-ground support will be basic. All updates via WhatsApp. Must attend on-campus event after RSVP.
+Contact & Support
+Q: How to contact support?
+A: Email: help_ascent@sst.scaler.com
+ReThesis - AI Research Blitz
+
+Registration & Participation
+Q: How do I register and participate?
+A: 1. Register through the official platform (Unstop). 
+2. Form your team (if applicable). 
+3. Join the official WhatsApp group. 
+4. Prepare and submit your abstract. 
+5. Wait for shortlist results. 
+6. If shortlisted, submit final presentation. 
+7. Attend the offline finale.
+Q: Who is eligible to participate?
+A: Open to aspiring AI researchers, developers, undergraduate, and postgraduate students from any discipline with an interest in Artificial Intelligence. Participants may be from technical or non-technical backgrounds, provided they can present a well-defined AI concept or research idea.
+Q: Can participants join individually or as a team?
+A: Yes, participants can either register individually or form teams. Team participation allows members to collaborate, divide responsibilities, and strengthen the overall quality of the idea and presentation. Team size guidelines will be followed as per the official instructions.
+Q: Are inter-college teams allowed?
+A: Yes, participants from different colleges can collaborate and form a team. This allows for interdisciplinary learning and encourages diverse perspectives in problem-solving and idea generation.
+Q: Can multiple teams participate from the same college?
+A: Yes, there is no restriction on the number of teams from a single college. Each team must ensure that their submission is unique and not overlapping with other teams.
+Q: What type of ideas can be submitted?
+A: Participants are expected to submit AI-related research ideas, concepts, or models. These can include theoretical approaches, system designs, or early-stage prototypes. The focus should be on innovation, feasibility, and potential real-world impact rather than fully developed products.
+Q: Where will updates and announcements be shared?
+A: All important communication, including submission guidelines, deadlines, shortlisting results, and final instructions, will be shared via the official WhatsApp group.
+Round 1 - Abstract Submission
+Q: What is required in Round 1?
+A: Participants must submit a well-structured research abstract that clearly explains their idea. The abstract should include the problem statement, the proposed AI-based approach, and the expected impact or outcome.
+Q: Where should the abstract be submitted?
+A: The abstract must be submitted in the official WhatsApp group, following the format specified by the organizers. Submissions not adhering to the format or submitted through other channels may not be considered.
+Q: What is the deadline of abstract submission?
+A: The submission deadline will be communicated through official channels. Late submissions will not be accepted.
+Q: How will submissions of the abstracts be evaluated?
+A: Abstracts will be evaluated based on innovation, technical depth, clarity of presentation, and feasibility of the proposed idea. Only the most promising and well-structured ideas will be shortlisted for the next stage.
+Q: What happens after Round 1?
+A: After evaluation, selected teams will be shortlisted and informed via the WhatsApp group. These teams will move forward to the final round and will be required to prepare a detailed presentation of their idea.
+Shortlisting & Preparation
+Q: What should shortlisted teams do?
+A: Shortlisted teams must prepare a comprehensive presentation (PPT) that explains their idea in detail, including the problem, approach, methodology, and expected outcomes.
+Q: What are the requirements for the final round of presentation?
+A: Final presentation slides must be submitted before the specified deadline shared with shortlisted teams. This ensures smooth coordination during the final round and proper scheduling of presentations.
+Final Round
+Q: Where is the final round?
+A: The final round will be conducted offline at Scaler School of Technology, Bengaluru-560100.
+Q: When is the final round?
+A: The final round will be on 16th May 2026 starting at 2:00 PM.
+Q: What is the presentation format?
+A: Each team will be given a strict time limit of 3 minutes to present their idea. The focus is on delivering a concise, impactful, and well-structured presentation within this timeframe.
+Q: When should participants arrive?
+A: Participants are advised to arrive at least 1-2 hours before the event start time. This allows sufficient time for registration, setup, and any pre-event instructions or briefings.
+Prizes
+Q: What are the prizes?
+A: Winner: Rs. 10,000 
+Runner-up: Rs. 6,000 
+Best Social Impact: Rs. 4,000. 
+Certificate of excellence for winners and participants as well.
+Rules & General Guidelines
+Q: What are the key rules?
+A: Participants must strictly follow all event guidelines, including adherence to time limits, submission formats, and originality of ideas. Proper conduct and professionalism are expected throughout the event. Judges' decisions will be final and binding.
+Q: What can lead to disqualification?
+A: Participants may be disqualified for plagiarism, missing submission deadlines, submitting incomplete or irrelevant content, or engaging in misconduct during the event. Any violation of the rules or misrepresentation of information may also lead to disqualification.
+Quanta - CP Individual Contest
+
+General
+Q: What is Quanta?
+A: Quanta is an individual competitive programming contest featuring carefully curated problems spanning algorithms, data structures, and mathematical thinking. It is organised by Scaler School of Technology under the Ascent banner.
+Q: Who can participate?
+A: The contest is open to students from all colleges across India, working professionals, and competitive programming enthusiasts. Participants from any branch or academic background are welcome — beginners are encouraged to apply.
+Q: Is prior competitive programming experience required?
+A: No. No prior experience is required. However, basic knowledge of C++, Java, or Python along with fundamental algorithms and data structures is recommended.
+Q: Where is the event held?
+A: The Online Qualifier is conducted remotely. The Offline Finals will be held on-campus at Scaler School of Technology, Bengaluru on 17th May.
+Q: Will accommodation and food be provided to the offline participants?
+A: No, accommodation and food will not be provided by the organizers. Participants are responsible for arranging their own travel, stay, and meals.
+Format & Rounds
+Q: What are the stages of Quanta?
+A: There are two rounds: 
+(1) Online Qualifier - 3 hours, individual contest, held on 19 Apr 2026 at 2:00 PM IST. Top performers qualify for the finals. 
+(2) Offline Finals - 3 hours, held on 17 May 2026 at 10:00 AM IST, on campus.
+Q: How long is each round?
+A: Both the Online Qualifier and Offline Finals are 3 hours each.
+Q: What type of problems will be asked?
+A: Problems cover algorithms, data structures, and mathematical thinking. They are crafted by experienced problem setters and inspired by global-level competitions.
+Q: What programming languages are allowed?
+A: C, C++, Java, and Python are the allowed languages.
+Rules & Eligibility
+Q: Can I participate in a team?
+A: No. Quanta is an individual contest only. Team participation is not permitted.
+Q: What happens if I use multiple accounts?
+A: Multiple account usage is strictly prohibited and will result in immediate disqualification.
+Q: Can I access the internet during the contest?
+A: Internet access is restricted to the contest platform only. No other websites or online resources are allowed.
+Q: Are multiple submissions allowed for the questions?
+A: Multiple submissions per problem are permitted, but only the latest correct one counts.
+Q: Is there any time penalty?
+A: Yes, time penalties apply for wrong submissions on accepted problems (e.g., +10 minutes per wrong submission).
+Q: What leads to disqualification?
+A: Plagiarism, code sharing, use of external/online solutions, misconduct, or multiple registrations. Getting caught results in a permanent ban from all future Ascent contests.
+Q: Are late logins allowed?
+A: No. Late logins are not permitted. Please join on time.
+Registration
+Q: How do I register?
+A: Click 'Register Now' on the event page and complete your individual registration with your name, email ID, and college. You will receive a confirmation email with further instructions.
+Q: What is the registration deadline?
+A: Registration closes on 19 Apr 2026 at 1:30 PM IST - 30 minutes before the online qualifier begins.
+Q: What should I do after registering?
+A: Join the WhatsApp community, open your confirmation email, and follow the instructions to access the contest platform. On contest day, log in using your registered account.
+Q: How will I know if I qualify for the Offline Finals?
+A: Selected participants will be notified via their registered email address.
+Key Dates
+Q: What are the key dates?
+A: Registration Deadline: 19 Apr 2026, 1:30 PM IST 
+Online Qualifier: 19 Apr 2026, 2:00 PM IST 
+Offline Finals: 17 May 2026, On Campus.
+Contact & Support
+Q: How to contact support?
+A: Email: help_ascent@sst.scaler.com. For more updates, follow Ascent on Instagram or join the WhatsApp community.
+Override.exe - Cybersecurity CTF
+
+Before the Event
+Q: What is Override.exe?
+A: A Jeopardy-style cybersecurity CTF competition across multiple domains.
+Q: When is the event?
+A: Online Qualifier: 19 April. Final Round: 17 May (1:00 PM - 4:00 PM).
+Q: Who can participate?
+A: All undergraduate students.
+Q: Do I need prior experience?
+A: Basic knowledge of programming and cybersecurity is recommended but not mandatory.
+Q: Where will updates be shared?
+A: Email, Unstop dashboard and WhatsApp Community.
+Q: What should I bring on the day?
+A: Bring your laptop, charger and pre-install any necessary tools and software.
+Team & Participation
+Q: What is the team size?
+A: 1-3 members.
+Q: Can I change my team?
+A: No. Once a team is confirmed, it cannot be changed under any circumstances.
+Q: Are cross-college teams allowed?
+A: Yes.
+Q: Can I join multiple teams?
+A: No.
+Event Details
+Q: How many rounds are there?
+A: Two. Online Qualifier and Final Round.
+Q: How many teams will be shortlisted for the final round?
+A: 150 participants (50 teams approximately) will be shortlisted for the final round.
+Q: Which platform will be used?
+A: The competition will be conducted on a dedicated CTF platform. Access details will be shared before the event.
+Rules
+Q: Can we solve the challenges prior or post the event duration?
+A: No. All challenges must be solved during the event duration.
+Q: Can we share flags between teams?
+A: No. Sharing flags between teams is not allowed.
+Facilities
+Q: Will Wi-Fi be provided?
+A: Yes. Wi-Fi will be available at the venue.
+Q: Will food be provided?
+A: Yes. Food and refreshments will be arranged throughout the event.
+Competition Structure
+Q: When is the online qualifier round?
+A: Online qualifier round is on 19th April, 2026.
+Q: What challenges will be in the online qualifier?
+A: Online qualifier challenges will test basic problem-solving and cybersecurity skills.
+Q: What will be the shortlisting criteria?
+A: Shortlisting criteria for the online qualifier round will be challenges solved, difficulty, and time of submission.
+Q: When is the final round?
+A: 17th May.
+Q: What is the mode of the final round?
+A: Offline. On the campus of Scaler School of Technology.
+Q: How are winners decided?
+A: Leaderboard ranking based on performance.
+Q: How to climb the leaderboard?
+A: Solve challenges and submit flags to earn points and climb the leaderboard. Challenges can be solved in any order.
+Disqualification Criteria
+Q: What can cause disqualification from the event?
+A: Plagiarism or sharing solutions between teams, exploiting the platform or infrastructure, submission of incorrect or manipulated flags, and misconduct during the event.
+Registration and Team Formation
+Q: How do I register?
+A: Register via Unstop through the TechFest website.
+Q: What details are required?
+A: Name, Email, College, Phone Number and Team Name.
+Q: How to form a team?
+A: Register individually, then the leader creates a team and members accept the invite.
+LaunchPad - Startup Pitch Competition
+
+Registration & Participation
+Q: How do I register and participate?
+A: 1. Register on Unstop. 
+2. Finalize your team (1-5 members). 
+3. Join the official WhatsApp group. 
+4. Prepare your elevator pitch. 
+5. Submit it before the deadline. 
+6. Wait for shortlist results. 
+7. If shortlisted, submit final deck. 
+8. Attend the offline finale.
+Q: Who is eligible to participate?
+A: Open to all aspiring entrepreneurs, undergraduate, and postgraduate students from any discipline. 
+Participants from both technical and non-technical backgrounds are welcome, provided they can present a well-structured startup idea. 
+This is an open innovation challenge — participants must bring their own original startup ideas, problem statements, and solutions.
+Ideas can be at any stage including 
+Early-stage concepts
+Prototype-level products
+Startups with initial traction or revenue.
+Q: Can participants join individually or as a team?
+A: Yes, participants can either register individually or as part of a team consisting of 1-5 members. Team participation allows for better collaboration, distribution of roles, and stronger overall presentations.
+Q: Are cross-college teams allowed?
+A: Yes, participants from different colleges can form teams. This encourages collaboration across diverse skill sets and perspectives.
+Q: What kind of ideas can be submitted?
+A: Participants must submit original startup ideas. These can be at any stage, including early-stage concepts, prototype-level products, or startups with initial traction. Each idea must clearly define the problem, proposed solution, target market, and potential scalability.
+Q: Where will updates and announcements be shared?
+A: All official updates, including submission instructions, shortlisting results, and final round details, will be communicated through the official WhatsApp group.
+Round 1 - Elevator Pitch
+Q: What is required in Round 1?
+A: Participants must submit a clear and concise elevator pitch that includes the problem statement, proposed solution, and market fit. Additional details such as traction, prototype/demo, or revenue data can be included to strengthen the pitch.
+Q: Where should the pitch be submitted?
+A: The elevator pitch must be submitted in the official WhatsApp group in the required format (text or PDF). Submissions outside the specified format or platform may not be considered.
+Q: What is the Round 1 pitch submission deadline?
+A: All elevator pitches must be submitted by April 22, 2026 (11:59 PM). Late submissions will not be accepted.
+Q: How will submissions of round 1 pitch be evaluated?
+A: Submissions will be evaluated based on innovation, clarity of idea, feasibility of execution, and scalability of the business model. Strong, well-structured ideas with clear value propositions will be prioritized.
+Q: What happens after Round 1 elevator pitch submission?
+A: After evaluation, the top 12 teams will be shortlisted and notified via the WhatsApp group. These teams will proceed to the final stage.
+Shortlisting & Deck Submission
+Q: What should shortlisted teams do?
+A: Shortlisted teams must prepare a comprehensive presentation deck that clearly explains their startup idea, business model, market opportunity, and growth potential.
+Q: Where to submit the deck?
+A: The final presentation deck must be submitted through the technical master drive. Detailed submission instructions will be shared with shortlisted teams.
+Q: What is the deadline for deck submission?
+A: All shortlisted teams must submit their final presentation deck by May 5, 2026. This submission confirms participation in the final round.
+Final Round
+Q: Where is the final?
+A: The final round will be conducted offline at Scaler School of Technology, Bengaluru (560100).
+Q: When is the final?
+A: The final round will take place on May 16, 2026, from 1:00 PM to 5:00 PM.
+Q: What is the format of presentation?
+A: Each team will be given 4 minutes to pitch their startup idea, followed by 4 minutes of Q&A with the judges. A warning bell will ring at 3 minutes 30 seconds, and there will be a strict cutoff at 4 minutes.
+Q: When should participants reach?
+A: Participants are advised to arrive at least 1-2 hours before the scheduled start time to complete registration, set up, and attend any pre-event briefings.
+Prizes
+Q: What is the prize distribution?
+A: Winner: Rs. 35,000 
+Runner-up: Rs. 25,000 
+Second Runner-up: Rs. 15,000. 
+Certificate of excellence for winners and participants as well.
+Rules & Disqualification
+Q: What are the key rules participants must follow?
+A: Participants must strictly adhere to all event guidelines, including submission deadlines, format requirements, and time limits during presentations. All ideas must be original, and participants are expected to maintain professional conduct throughout the event. Judges' decisions will be final and binding.
+Q: What can lead to disqualification?
+A: Participants may be disqualified for plagiarism, submitting copied or unoriginal ideas, missing deadlines, providing incomplete or misleading information, exceeding presentation time limits, or engaging in misconduct during the event.
+InVariant - CP Team Contest
+
+General
+Q: What is InVariant?
+A: InVariant is an ICPC-style competitive programming contest that tests teamwork, strategy, and algorithmic excellence. Teams collaborate to solve curated problems spanning algorithms, data structures, and mathematical reasoning under strict contest conditions.
+Q: Who organises InVariant?
+A: InVariant is organised by Scaler School of Technology, Bengaluru, under the Ascent event series.
+Q: What are the prizes?
+A: Prizes worth Rs. 33,000 are up for grabs. The top 10 teams win prizes — check the official event page or announcements for the full prize breakup.
+Q: Who can participate?
+A: Students from all colleges across India and competitive programming enthusiasts are welcome. Participants from any branch or academic background can register.
+Q: Is prior ICPC experience required?
+A: No. No prior ICPC experience is required. However, familiarity with competitive programming and basic algorithmic concepts is recommended.
+Team & Eligibility
+Q: Can I participate alone?
+A: No. InVariant is a team contest only. Each team must have 2 to 3 members. Solo participation is not allowed.
+Q: How many members can a team have?
+A: Each team must have a minimum of 2 and a maximum of 3 members.
+Q: Can team members be from different colleges?
+A: Yes, team members from different colleges can form a team together.
+Q: Will accommodation and food be provided to offline participants?
+A: No, accommodation and food will not be provided by the organisers. Participants are responsible for arranging their own travel, stay, and meals. The Offline Finals will be held at Scaler School of Technology, Bengaluru on 17th May.
+Format & Rounds
+Q: What are the stages of InVariant?
+A: There are two rounds: 
+(1) Online Qualifier - 3 hours, ICPC-style team contest, held on 20 Apr 2026 at 2:30 PM IST. Top teams qualify for the finals. 
+(2) Offline Finals - 5 hours, on-campus at Scaler School of Technology on 17 May 2026 at 2:30 PM IST.
+Q: How long is the Online Qualifier?
+A: The Online Qualifier is 3 hours long.
+Q: How long are the Offline Finals?
+A: The Offline Finals are 5 hours long, running from 3:00 PM to 8:00 PM.
+Q: What is the contest format?
+A: InVariant follows ICPC-style rules — teams share a single computer and solve as many problems as possible. The objective is maximum problems solved in minimum time with fewer penalties.
+Q: What types of problems will be asked?
+A: Problems cover algorithms and data structures of varying difficulty, similar to global collegiate programming contests (ICPC).
+Q: What is the Freeze Period during Offline Finals?
+A: From 7:00 PM to 8:00 PM, the leaderboard is frozen. Teams can continue submitting, but public standings reflect scores only up to 7:00 PM. Final standings are calculated after the contest ends.
+Rules & Regulations
+Q: What programming languages are allowed?
+A: C, C++, Java, and Python are permitted.
+Q: How many computers can a team use?
+A: Only one computer per team is allowed — only during the Offline Finals. ICPC-style rules apply. (Not applicable for online round.)
+Q: Can we access the internet during the contest?
+A: Internet access is restricted to the contest platform only. No external websites or resources are allowed.
+Q: Are multiple submissions allowed per problem?
+A: Yes. Multiple submissions per problem are allowed, but only the first correct solution counts for scoring.
+Q: Are time penalties applied?
+A: Yes. Each wrong submission on a problem you eventually solve adds 20 minutes of penalty to your total time.
+Q: What leads to disqualification?
+A: Plagiarism, use of online/external solutions, code sharing between teams, misconduct, or multiple registrations. Any misconduct results in a permanent ban from all future Ascent contests.
+Q: Are late logins allowed?
+A: No. Late logins are not permitted. Please ensure your team joins on time.
+Balloon System (Offline Finals)
+Q: What is the balloon system?
+A: The balloon system is a fun visual indicator of team progress during the Offline Finals. Teams receive 1 balloon attached to their table for each problem they solve correctly.
+Q: What are the special coloured balloons?
+A: 12 specially coloured balloons are awarded to the first team to solve each problem — one unique colour per problem. These are 'First Solve' balloons and are a prestigious recognition during the contest.
+Registration
+Q: How do I register?
+A: Click 'Register Now' on the event page and complete your individual registration. Then create your team by adding members using their registered email IDs. All invited members must accept the team invitation to confirm team formation.
+Q: What is the registration deadline?
+A: Registration closes before the Online Qualifier on 20 Apr 2026. Keep an eye on the official event page for the exact cutoff time.
+Q: What should I do after registering?
+A: Open your confirmation email and follow the instructions to access the contest platform. On contest day, log in and participate through the contest platform.
+Q: How will we know if our team qualified for the Offline Finals?
+A: Qualifying teams will be notified via their registered email addresses after the Online Qualifier results are processed.
+Requirements
+Q: When should we arrive for the Offline Finals?
+A: Teams should arrive by 2:30 PM for seating and setup. The contest begins at 3:00 PM sharp.
+Q: What should we bring?
+A: Bring your own laptop (only one per team). Test your IDE and development environment beforehand. Late arrivals will not be accommodated.
+Q: When will prize distribution happen?
+A: Prize distribution will take place from 8:00 PM to 8:30 PM after the contest ends. Final standings will be announced at 8:10 PM, followed by award presentation and a group photo.
+Key Dates
+Q: What are the key dates?
+A: Online Qualifiers: 20 Apr 2026, 2:30 PM IST 
+Offline Finals: 17 May 2026, 2:30 PM IST (On Campus) 
+Contest Freeze (Finals): 17 May 2026, 7:00 PM IST 
+Prize Distribution: 17 May 2026, 8:00 PM - 8:30 PM IST.
+Contact & Support
+Q: How to contact support?
+A: Email: help_ascent@sst.scaler.com. For updates, follow Ascent on Instagram or join the WhatsApp community.
+Genesis: Build What You Wish Existed
+
+Participation & Eligibility
+Q: Who can participate?
+A: Class 11-12 students from any school or coaching center.
+Q: Can beginners join?
+A: Yes. No coding or AI experience is required.
+Q: What is the team size?
+A: 2-3 members per team.
+Q: Can students from different schools form a team?
+A: Yes, cross-school teams are allowed.
+Registration Process
+Q: Do we register individually or as a team?
+A: First individually, then form a team.
+Q: How is a team formed?
+A: Team leader adds members via registered email IDs, members accept invite, and team is confirmed.
+Q: Can we change our team later?
+A: No. Once confirmed, teams cannot be changed.
+Q: What is the 'Vibe Check' idea?
+A: A simple idea: one everyday problem you wish an app solved.
+Q: What happens after registration?
+A: Shortlisted teams receive a confirmation + Pre-Flight Checklist.
+Selection & Timeline
+Q: When will selected teams be announced?
+A: By April 29, 2026.
+Q: What if we are waitlisted?
+A: You may be invited between May 2 - May 5, 2026.
+Q: Do we need to confirm participation?
+A: Yes, RSVP is mandatory within the given window.
+Mandatory Requirements
+Q: Is joining the WhatsApp group compulsory?
+A: Yes. Not joining = disqualification.
+Q: Is the participation form mandatory?
+A: Yes, must be submitted before the deadline.
+Q: Do we need to create AI tool accounts before the event?
+A: Yes. This is mandatory.
+Q: What if we don't complete setup beforehand?
+A: You may face delays or disqualification.
+Event Format
+Q: What happens on event day?
+A: Live AI demo
+3-hour build sprint
+Final prototype demo.
+Q: How long is the event?
+A: Approximately 6 hours total.
+Q: What do we have to build?
+A: An app based on: 'What is something you wish existed?'
+Tools & Building
+Q: Can we use AI tools?
+A: Yes. Tools like v0.dev, Claude, WebSim are encouraged.
+Q: Do we need to code?
+A: No. You can build using AI tools.
+Q: Can we use pre-built projects?
+A: No. Everything must be built during the event.
+Mentorship
+Q: Will mentors help us?
+A: Yes, for guidance and prompt engineering.
+Q: Will mentors build the project for us?
+A: No.
+Presentation & Judging
+Q: What is the final presentation format?
+A: 2-minute live demo only (no slides allowed).
+Q: What are the judging criteria?
+A: Creativity
+Technical implementation,
+Impact/wow factor
+Presentation.
+Rules & Logistics
+Q: What should we bring?
+A: Laptop + charger
+Notebook (optional)
+School ID.
+Q: Will internet be provided?
+A: Yes.
+Q: Is full attendance required?
+A: Yes, you must stay for the entire event.
+Disqualification
+Q: What leads to disqualification?
+A: Pre-built projects
+Plagiarism
+Misconduct
+Not joining the WhatsApp group
+Ignoring mandatory steps.
+Ship to Scale: Build-Break-Bank
+
+Before the Event
+Q: How prepared should we be before arriving?
+A: Don't come blank - come ready. 
+Have a rough idea + tech stack
+Keep all tools installed
+Bring your laptop, charger, and essentials
+Check official updates before arriving.
+Q: Do we need a finalized idea before the event?
+A: No. Your submitted idea is only for selection. You can refine or completely pivot during the Idea Validation Phase (9:30-10:00 AM) based on mentor feedback.
+Q: Will any problem statement or theme be provided?
+A: No fixed problem statement will be given. This is a product-building challenge, not a problem-solving contest — you define what to build.
+Q: Where will updates be shared?
+A: All major updates — schedule changes, venue details, RSVP confirmations, and announcements — will be posted in the official WhatsApp group. Stay active there.
+Team & Participation
+Q: Can we change team members after selection?
+A: No - teams are locked after selection. If you still want to change, you'll need to re-register as a new team.
+Q: What if a team member cannot attend on the event day?
+A: Your team must continue with the remaining members. No replacements will be allowed.
+Q: Do all team members need to actively contribute during the evaluation?
+A: Not necessarily, but every team member should be aware of the product and decisions made. During the Q&A, judges may direct questions to any member. If only one person understands the project while others are disconnected, it reflects poorly on overall team alignment.
+Q: Can we leave the venue during the hackathon?
+A: No. Participants are required to remain on campus for the full 10-hour duration.
+Build & Development Rules
+Q: What exactly must be built during the hackathon?
+A: All core functionality, logic, and integrations must be developed during the event. You are expected to build a working MVP within the given time.
+Q: What can we prepare beforehand?
+A: You may prepare: 
+Development environment
+Frameworks/boilerplate
+Datasets or APIs. 
+You may NOT bring: 
+Pre-built features, 
+Completed workflows
+Ready-to-deploy products.
+Q: Can we use external APIs, libraries, or AI tools?
+A: Yes. However, your project should demonstrate original thinking and implementation, not just API stitching.
+Q: Are no-code or low-code tools allowed?
+A: Yes, but evaluation will depend on how much value you create, not what the platform provides.
+Facilities
+Q: Will Wi-Fi be provided?
+A: Yes, Wi-Fi will be available at the venue.
+Q: Will refreshments be provided?
+A: Yes, refreshments will be arranged throughout the event.
+Rules & Fair Play
+Q: What leads to disqualification?
+A: Using pre-built full solutions
+copying or sharing code across teams,
+fake demos or misleading claims. 
+These are strictly enforced.
+Product Strategy
+Q: How complete does our MVP need to be?
+A: Your MVP must clearly demonstrate a working core feature. A small, functional product scores higher than a large, broken one.
+Q: Should we aim for a complex idea or a simple one?
+A: Choose something focused and achievable within 10 hours. Complexity without execution will hurt your chances.
+Q: Can we pivot our idea during the event?
+A: Yes - and often you should. The event is designed to allow iteration based on mentor feedback.
+Time & Execution
+Q: How should we manage the 10-hour timeline?
+A: A practical breakdown: 
+Early phase - refine idea and define MVP
+Middle phase - build core functionality
+Final phase - stabilize demo and prepare pitch. 
+This aligns with the official event flow.
+Q: When should we stop building and start preparing the pitch?
+A: Ideally by 4:30-5:00 PM, before the demo session begins.
+Q: What if we get stuck during development?
+A: Simplify immediately. Focus on delivering one clear, working feature instead of trying to fix everything.
+Mentorship
+Q: Will mentors be available throughout the hackathon?
+A: Mentors will be available during key phases of the event, not continuously. 
+You can expect 
+early-stage guidance during the Idea Validation Phase 
+structured feedback during the mid-sprint mentor round (around 4:00-4:30 PM). 
+Outside these windows, mentors may circulate, but availability is not guaranteed.
+Teams are expected to make independent decisions and use mentor time strategically.
+Demo & Submission
+Q: What are we expected to present?
+A: You must present: 
+a working prototype
+a clear demo of your core feature
+optional slides (if needed). 
+The emphasis is on product demonstration, not presentation slides.
+Q: Can we use a recorded demo instead of live?
+A: Only as a backup. Your evaluation will primarily depend on the live demo.
+Q: What happens if our demo doesn't work during evaluation?
+A: Judges will evaluate based on what you can demonstrate. A non-functional demo significantly reduces your chances.
+Pitch & Judging
+Q: What is the pitch format?
+A: ~3 minutes: pitch + demo, followed by ~2-3 minutes: Q&A. 
+You are expected to clearly communicate your product under time pressure.
+Q: What do judges focus on the most?
+A: Clarity of problem and solution
+working demonstration
+feasibility and scalability
+confidence during Q&A.
+Prizes & Results
+Q: What do winning teams receive?
+A: Deployment credits (Rs. 20,000 distributed among top teams)
+opportunity for a VC interview
+recognition and certificates.
+Q: When will results be announced?
+A: Results will be declared at the end of the event (around 6:50-7:00 PM) after judge deliberation.
+Anvil Hackathon
+
+Before the Event
+Q: What should I bring on the day?
+A: Bring your laptop, charger, all required software pre-installed, and any accessories your project might need. Do not rely on setting up tools at the venue.
+Q: Will accommodation be provided?
+A: No. Participants must arrange their own stay. We recommend exploring nearby accommodation options in advance.
+Q: Where will updates be shared?
+A: All major updates — schedule changes, venue details, RSVP confirmations, and announcements — will be posted in the official WhatsApp group. Stay active there.
+Q: When will the problem statements be revealed?
+A: Problem statements will be released on May 3rd to all confirmed participants, giving you time to ideate and prepare before the event.
+Team & Participation
+Q: Can I change my team members?
+A: No. Once a team is confirmed, it cannot be changed under any circumstances. Team assignments are final.
+Q: Can I join more than one team?
+A: No. Each participant can only be part of one team.
+Q: What if a team member drops out during the hackathon?
+A: Your team must continue with the remaining members. Team changes are not permitted once the hackathon has begun.
+Q: Can we change our project idea after the hackathon starts?
+A: Yes. You can iterate or pivot your idea during the 24 hours. Just ensure the final submission is fully built within the hackathon window.
+Rules & Development
+Q: Can we use external libraries, frameworks, or APIs?
+A: Yes. You are free to use external libraries, open-source frameworks, and APIs. However, all core logic and product must be built during the event.
+Q: Can we leave the venue during the hackathon?
+A: No. Participants are required to remain on campus for the full 24-hour duration.
+Mentors & Support
+Q: Will mentors be available?
+A: Yes. Mentors will visit the venue twice during the hackathon to help with debugging, system architecture, API integrations, and product direction.
+Q: When can we approach mentors?
+A: Mentors will come to the venue twice during the hackathon to assist teams. Make the most of their visits for debugging, architecture advice, and product feedback.
+Facilities
+Q: Will Wi-Fi be provided?
+A: Yes. Wi-Fi will be available at the venue.
+Q: Will food be provided?
+A: Yes. Food and refreshments will be arranged throughout the event.
+Submission
+Q: What do we need to submit?
+A: GitHub repository link, deployed link, and a demo video.
+Q: What is the submission deadline?
+A: 10:00 AM on 16th May. Late submissions will not be accepted — no exceptions.
+Q: What if our project is not fully complete?
+A: You must present a working prototype. Non-functional or incomplete projects risk disqualification. It is better to submit a smaller working feature than a broken full product.
+Judging
+Q: How will our project be judged?
+A: Projects are evaluated on: Innovation and originality, Technical complexity, Feasibility, Impact and usefulness, and Demo and presentation quality.
+Q: How does the judging round work?
+A: Judges visit each team between 11:00 AM and 2:00 PM on 16th May. You get 3 minutes to demo and 2 minutes for Q&A. Prepare a clear, focused walkthrough of your prototype.
+Prizes & Awards
+Q: What are the top prizes?
+A: Winner: Rs. 20,000 | Runner-Up: Rs. 12,000 | Second Runner-Up: Rs. 8,000.
+Q: Are there special category awards?
+A: Yes
+Most Innovative Idea (Rs. 3,000), 
+Best UI/UX (Rs. 2,500), 
+Best Social Impact (Rs. 2,500)
+Best Use of Sponsor Technology (Rs. 2,000).
+Q: Can we win both a podium prize and a special award?
+A: No. Podium winners (top 3) are not eligible for special category awards.
+Q: Will certificates be provided?
+A: Yes. All participants will receive e-certificates. Top-performing teams will receive additional certificates for their achievement.
+Results
+Q: When will results be announced?
+A: Results will be announced during the closing ceremony on 16th May, after the judging round concludes.
+Q: How will we be notified?
+A: Final results and winner announcements will be shared in the official WhatsApp group.
